@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Perfector | AI Writing Assistant</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        },
+                        whatsapp: '#25D366'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0B0E14; color: #E2E8F0; }
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+            top: -200px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <div class="hero-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-400 to-brand-600 flex items-center justify-center text-white">
+                    <i class="ph-bold ph-magic-wand text-xl"></i>
+                </div>
+                <span class="font-bold text-xl tracking-tight text-white">Prompt Perfector</span>
+            </div>
+            <a href="#install" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-medium transition-all">
+                Get Started
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-20 px-6 max-w-6xl mx-auto text-center relative">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-400 text-sm font-medium mb-8">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+            </span>
+            v6.0 is now live
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1] mb-8">
+            Write perfectly in <br>
+            <span class="text-gradient">WhatsApp Web</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10">
+            A powerful AI assistant built directly into your chat bar. Fix grammar, dictate voice commands, and rewrite messages instantly—all for free.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="#install" class="px-8 py-4 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 text-white font-bold shadow-lg shadow-brand-500/25 hover:scale-105 transition-transform flex items-center gap-2">
+                <i class="ph-bold ph-download-simple text-xl"></i>
+                Download for Chrome / Brave
+            </a>
+            <a href="https://github.com/yourusername/prompt-perfector" target="_blank" class="px-8 py-4 rounded-xl glass-panel text-white font-medium hover:bg-white/5 transition-colors flex items-center gap-2">
+                <i class="ph-fill ph-github-logo text-xl"></i>
+                View Source Code
+            </a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 px-6 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-panel p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center mb-6">
+                        <i class="ph-bold ph-microphone-stage text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Voice Commands</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Don't just dictate. Give the AI instructions like "write a polite reply" and it streams the final message directly into your chat box.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass-panel p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center mb-6">
+                        <i class="ph-bold ph-magic-wand text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">One-Click Polish</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Draft a messy message and hit Apply. The AI instantly fixes grammar, spelling, and tone, making you sound perfectly professional.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass-panel p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center mb-6">
+                        <i class="ph-bold ph-lightning text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Custom Presets</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Translate your messages to Hindi, expand short replies into long paragraphs, or make them casual with the built-in dropdown menu.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Guide (Manual ZIP method) -->
+    <section id="install" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">How to Install (Free Version)</h2>
+            <p class="text-slate-400 text-lg">
+                Because this extension is completely free and open-source, it isn't listed on the Web Store. You just need to install it manually in 3 simple steps.
+            </p>
+        </div>
+
+        <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-700 before:to-transparent">
+            
+            <!-- Step 1 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-[#0B0E14] bg-brand-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">1</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-2xl">
+                    <h4 class="text-xl font-bold text-white mb-2">Download the Extension</h4>
+                    <p class="text-slate-400 mb-4">Click the button below to download the extension as a ZIP file, then extract/unzip the folder on your computer.</p>
+                    <a href="/prompt-perfector-v6.zip" download class="inline-flex px-5 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium transition-colors">
+                        <i class="ph-bold ph-download-simple mr-2"></i> Download .ZIP
+                    </a>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-[#0B0E14] bg-brand-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">2</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-2xl">
+                    <h4 class="text-xl font-bold text-white mb-2">Enable Developer Mode</h4>
+                    <p class="text-slate-400">Open your browser and navigate to <code class="text-brand-400 bg-brand-400/10 px-2 py-0.5 rounded">chrome://extensions</code>. In the top right corner, toggle <strong>Developer mode</strong> on.</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-[#0B0E14] bg-brand-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">3</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 rounded-2xl">
+                    <h4 class="text-xl font-bold text-white mb-2">Load the Extension</h4>
+                    <p class="text-slate-400">Click the <strong>Load unpacked</strong> button in the top left. Select the unzipped `prompt-perfector-v6` folder. You're done!</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12 mt-20 text-center">
+        <p class="text-slate-500 font-medium">Built with <i class="ph-fill ph-heart text-red-500"></i> for productivity.</p>
+    </footer>
+
+</body>
+</html>
